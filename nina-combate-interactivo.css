@@ -220,7 +220,7 @@
     border:1px solid #59434c;
 }
 
-.nba-seccion summary {
+.nba-seccion > summary {
     display:flex;
     align-items:center;
     justify-content:center;
@@ -234,28 +234,28 @@
     transition:.3s;
 }
 
-.nba-seccion summary::-webkit-details-marker {
+.nba summary::-webkit-details-marker {
     display:none;
 }
 
-.nba-seccion summary::marker {
+.nba summary::marker {
     content:"";
 }
 
-.nba-seccion summary::before,
-.nba-seccion summary::after {
+.nba-seccion > summary::before,
+.nba-seccion > summary::after {
     content:"";
     flex:1;
     height:1px;
     background:linear-gradient(90deg,transparent,#937654);
 }
 
-.nba-seccion summary::after {
+.nba-seccion > summary::after {
     background:linear-gradient(90deg,#937654,transparent);
 }
 
-.nba-seccion summary:hover,
-.nba-seccion[open] summary {
+.nba-seccion > summary:hover,
+.nba-seccion[open] > summary {
     background:#392630;
     color:#e2b0c5;
 }
@@ -346,6 +346,60 @@
     margin-bottom:10px;
 }
 
+/* DESPLEGABLES DE HABILIDADES */
+
+.nba .nba-panel > summary {
+    display:flex!important;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    padding:7px 2px;
+    font-size:10px;
+    letter-spacing:1px;
+    color:var(--claro);
+    background:transparent;
+    cursor:pointer;
+    list-style:none;
+}
+
+.nba .nba-panel > summary::before {
+    content:none;
+}
+
+.nba .nba-panel > summary::after {
+    content:"+";
+    flex:none;
+    width:auto;
+    height:auto;
+    background:none;
+    color:var(--acento);
+    font-size:14px;
+}
+
+.nba .nba-panel[open] > summary::after {
+    content:"−";
+}
+
+.nba .nba-panel > summary:hover {
+    color:#f1dce5;
+    background:transparent;
+}
+
+.nba .nba-panel .nba-linea {
+    margin:8px 0;
+    background:linear-gradient(90deg,transparent,var(--acento),transparent);
+}
+
+.nba .nba-panel b {
+    color:var(--claro)!important;
+}
+
+.nba .nba-panel > details {
+    margin-top:6px;
+}
+
+/* FIRMA Y ORNAMENTO INFERIOR */
+
 .nba-pie {
     text-align:center;
     padding-bottom:5px;
@@ -356,6 +410,8 @@
     color:#c98ba5;
     margin:5px 0;
 }
+
+/* ADAPTACIÓN A MÓVILES */
 
 @media(max-width:420px) {
     .nba-marco {padding:8px;}
