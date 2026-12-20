@@ -1,0 +1,394 @@
+.nba {
+    width: 100%;
+    max-width: 570px;
+    margin: 12px auto;
+    padding: 6px;
+    background: #171317;
+    border: 1px solid #bfa176;
+    color: #d8cdd2;
+    font: 12px/1.5 Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.nba * {
+    box-sizing: border-box;
+}
+
+.nba-marco {
+    border: 1px solid #59434c;
+    padding: 15px;
+}
+
+.nba-cabecera {
+    text-align: center;
+    padding: 5px 0 15px;
+}
+
+.nba-joya {
+    font: 36px Georgia, serif;
+    color: #dfb6c8;
+    text-shadow: 0 0 14px #c98ba566;
+    animation: nba-brillo 4s ease-in-out infinite;
+}
+
+@keyframes nba-brillo {
+    50% {
+        text-shadow: 0 0 20px #dfb6c8;
+    }
+}
+
+.nba-ornamento {
+    color: #c6a36c;
+    font: 15px Georgia, serif;
+    letter-spacing: 3px;
+}
+
+.nba-distintivo {
+    color: #c6a36c;
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.nba-titulo {
+    font: italic 32px Georgia, serif;
+    color: #f1dce5;
+    margin: 7px 0;
+}
+
+.nba-frase {
+    color: #c98ba5;
+    font: italic 12px Georgia, serif;
+}
+
+.nba-turno {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #bfa176;
+    margin-top: 10px;
+}
+
+.nba-linea {
+    height: 1px;
+    margin: 12px 0;
+    background: linear-gradient(90deg,transparent,#937654,transparent);
+}
+
+.nba-versus {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 38px minmax(0,1fr);
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.nba-nina {
+    --acento: #c98ba5;
+    --claro: #e2b0c5;
+    --panel: #30212a;
+}
+
+.nba-monstruo {
+    --acento: #c6a36c;
+    --claro: #d4b588;
+    --panel: #30281d;
+}
+
+.nba-identidad {
+    color: var(--acento);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.nba-nombre {
+    color: var(--claro);
+    font: italic 20px Georgia, serif;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.nba-info {
+    color: #b6a7af;
+    font-size: 9px;
+}
+
+.nba-vs {
+    font: italic 17px Georgia, serif;
+    color: #c6a36c;
+}
+
+.nba-vs span {
+    display: block;
+    font-size: 25px;
+}
+
+.nba-vidas {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.nba-pv {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--acento);
+    font-size: 10px;
+}
+
+.nba-pv strong {
+    color: var(--claro);
+    font: 21px Georgia, serif;
+}
+
+.nba-barra {
+    height: 9px;
+    background: #352b2b;
+    border: 1px solid #59434c;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.nba-relleno {
+    height: 100%;
+    max-width: 100%;
+    background: linear-gradient(90deg,#86445f,#e2b0c5);
+    animation: nba-vida .8s ease-out;
+    transform-origin: left;
+}
+
+.nba-monstruo .nba-relleno {
+    background: linear-gradient(90deg,#84633e,#d5b47c);
+    transform-origin: right;
+}
+
+@keyframes nba-vida {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+}
+
+.nba-menu {
+    display: flex;
+    gap: 4px;
+    margin: 12px 0;
+}
+
+.nba-menu a {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 2px;
+    text-align: center;
+    background: #281e25;
+    border: 1px solid #59434c;
+    color: #c98ba5 !important;
+    font-size: 9px;
+    text-decoration: none !important;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nba-menu a:hover,
+.nba-menu a:focus {
+    background: #49303e;
+    border-color: #bfa176;
+    color: #f1dce5 !important;
+}
+
+.nba-seccion {
+    margin: 10px 0;
+    border: 1px solid #59434c;
+    background: #211b20;
+}
+
+.nba-seccion summary {
+    padding: 9px;
+    color: #c6a36c;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    list-style: none;
+    transition: .3s;
+}
+
+.nba-seccion summary::-webkit-details-marker {
+    display: none;
+}
+
+.nba-seccion summary::after {
+    content: " +";
+    color: #c98ba5;
+}
+
+.nba-seccion[open] summary::after {
+    content: " −";
+}
+
+.nba-seccion summary:hover {
+    background: #49303e;
+    color: #f1dce5;
+}
+
+.nba-contenido {
+    padding: 8px;
+}
+
+.nba-etiqueta {
+    color: #bfa176;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin: 8px 0;
+}
+
+.nba-duelo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 25px minmax(0,1fr);
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.nba-resultado {
+    background: var(--panel);
+    border: 1px solid #59434c;
+    padding: 10px 3px;
+    transition: .3s;
+}
+
+.nba-resultado:hover {
+    border-color: var(--acento);
+    box-shadow: 0 0 12px #c98ba522;
+}
+
+.nba-numero {
+    font: 30px Georgia, serif;
+    color: var(--claro);
+}
+
+.nba-formula {
+    font-size: 10px;
+    color: #d8cdd2;
+}
+
+.nba-simbolo {
+    color: #c6a36c;
+    font-size: 18px;
+}
+
+.nba-balance {
+    background: #261e24;
+    padding: 7px;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.nba-balance-datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.nba-dano {
+    font: 20px Georgia, serif;
+    color: var(--claro);
+}
+
+.nba-stat {
+    display: grid;
+    grid-template-columns: 45px minmax(0,1fr) 45px;
+    align-items: center;
+    text-align: center;
+    padding: 6px;
+    background: #281e25;
+    margin: 3px 0;
+    border: 1px solid transparent;
+    transition: .3s;
+}
+
+.nba-stat:hover {
+    background: #392630;
+    border-color: #937654;
+}
+
+.nba-stat-nina {
+    font: 20px Georgia, serif;
+    color: #e2b0c5;
+}
+
+.nba-stat-pnj {
+    font: 20px Georgia, serif;
+    color: #c6a36c;
+}
+
+.nba-stat-nombre {
+    color: #bfa176;
+    font-size: 10px;
+}
+
+.nba-subtitulo {
+    color: var(--acento);
+    font-weight: bold;
+    font-size: 11px;
+    margin: 6px 0;
+}
+
+.nba-panel {
+    background: var(--panel);
+    padding: 8px;
+    margin: 4px 0;
+}
+
+.nba-panel:hover {
+    box-shadow: inset 0 0 10px #c6a36c15;
+}
+
+.nba-corazones {
+    color: #c98ba5;
+    font-size: 19px;
+    text-align: right;
+}
+
+.nba-dedicatoria {
+    color: #c98ba5;
+    font: italic 11px Georgia, serif;
+}
+
+.nba-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 5px 0;
+    border-bottom: 1px solid #59434c;
+    font-size: 10px;
+}
+
+.nba-item span:first-child {
+    color: #c6a36c;
+}
+
+.nba-pie {
+    text-align: center;
+    padding: 8px 0 3px;
+}
+
+.nba-firma {
+    color: #c98ba5;
+    font: italic 12px Georgia, serif;
+    margin: 5px 0;
+}
+
+@media (max-width: 420px) {
+    .nba-marco { padding: 8px; }
+    .nba-nombre { font-size: 17px; }
+    .nba-titulo { font-size: 27px; }
+    .nba-formula { font-size: 9px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nba * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
