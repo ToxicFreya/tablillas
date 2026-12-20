@@ -1,0 +1,143 @@
+
+.meli-tabla {
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+    background: #19251f;
+    border: 1px solid #87977c;
+    border-radius: 18px;
+    box-sizing: border-box;
+    color: #d5ddd3;
+    font-family: Georgia, serif;
+}
+
+.meli-marco {
+    margin: 5px;
+    border: 1px solid #465b49;
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.meli-ornamento {
+    display: block;
+    width: 75%;
+    height: auto;
+    margin: 12px auto 0;
+}
+
+.meli-cabecera {
+    padding: 5px 25px 0;
+    text-align: center;
+}
+
+.meli-titulo {
+    font-size: 28px;
+    font-style: italic;
+    color: #d5d9bd;
+    line-height: 1.2;
+}
+
+.meli-datos {
+    margin: 10px auto;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #a5b397;
+}
+
+.meli-separador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 90%;
+    margin: 12px auto;
+}
+
+.meli-linea-izq {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #87977c);
+}
+
+.meli-linea-der {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to left, transparent, #87977c);
+}
+
+.meli-rombo {
+    font-size: 9px;
+    color: #b8c3a1;
+}
+
+.meli-brote {
+    position: relative;
+    width: 46px;
+    height: 30px;
+}
+
+.meli-hoja-izq,
+.meli-hoja-der {
+    position: absolute;
+    top: 3px;
+    width: 17px;
+    height: 12px;
+    background: #87977c;
+    border: 1px solid #b8c3a1;
+    border-radius: 90% 0 90% 0;
+}
+
+.meli-hoja-izq {
+    left: 5px;
+    transform: rotate(65deg);
+}
+
+.meli-hoja-der {
+    right: 5px;
+    transform: rotate(25deg);
+}
+
+.meli-tallo {
+    position: absolute;
+    left: 22px;
+    top: 12px;
+    width: 1px;
+    height: 15px;
+    background: #a5b397;
+}
+
+.meli-flor1,
+.meli-flor2,
+.meli-flor3 {
+    position: absolute;
+    width: 5px;
+    height: 6px;
+    background: #e8e7d5;
+    border-radius: 50%;
+}
+
+.meli-flor1 {
+    left: 19px;
+    top: 14px;
+}
+
+.meli-flor2 {
+    left: 23px;
+    top: 18px;
+}
+
+.meli-flor3 {
+    left: 19px;
+    top: 22px;
+}
+
+.meli-texto {
+    padding: 10px 30px 25px;
+    font-family: Georgia, serif;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: justify;
+    color: #d5ddd3;
+}
