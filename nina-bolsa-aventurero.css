@@ -1,0 +1,327 @@
+.baul.nf-lady {
+    --nf-rose: #dba4ba;
+    --nf-gold: #d29d4d;
+    --nf-ink: #f1e4e9;
+    box-sizing: border-box;
+    background: radial-gradient(ellipse at 20% 0%,#40212f 0%,#20151e 45%,#130f15 100%);
+    border: 1px solid #68414f;
+    color: var(--nf-ink);
+    box-shadow: 0 8px 24px #0005;
+    overflow: hidden;
+}
+
+.nf-lady .baconts {
+    background: transparent !important;
+}
+
+.nf-lady .bacont {
+    color: var(--nf-ink);
+    scrollbar-color: #a65d7e #20151e;
+    scrollbar-width: thin;
+}
+
+.nf-lady .batabs {
+    display: flex;
+    background: #160f17 !important;
+    border-top: 1px solid #694453;
+    gap: 0;
+}
+
+.nf-lady .batabs span {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    padding: 14px 2px !important;
+    font-size: 9px !important;
+    letter-spacing: 1px;
+    color: #e4c5d3 !important;
+    border-right: 1px solid #432c39;
+    cursor: pointer;
+}
+
+.nf-lady .batabs span.active {
+    background: linear-gradient(180deg,#74374f,#341b2b) !important;
+    box-shadow: inset 0 2px #d18aaf;
+    color: #fff !important;
+}
+
+.nf-lady .baleft {
+    background: linear-gradient(150deg,#351e2b,#19131a) !important;
+}
+
+.nf-lady .baleft q {
+    background: transparent !important;
+}
+
+.nf-lady .bamain {
+    position: relative;
+}
+
+.nf-lady .bamain:after {
+    content: "LADY FONTAINE  ·  CABIN X";
+    position: absolute;
+    bottom: 12px;
+    left: 8px;
+    right: 8px;
+    text-align: center;
+    padding: 12px 3px;
+    background: linear-gradient(transparent,#2c1727dd);
+    font: 10px Georgia;
+    letter-spacing: 2px;
+    color: #f1e4e9;
+    pointer-events: none;
+}
+
+.nf-lady #bares h {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font: italic 18px Georgia !important;
+    color: #efd6e1 !important;
+    margin: 15px 10px 9px;
+    background: none !important;
+}
+
+.nf-lady #bares h:before {
+    content: "❧";
+    color: #d18aaf;
+}
+
+.nf-lady #bares h:after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid #674353;
+}
+
+.nf-lady #bares .bapj {
+    background: radial-gradient(ellipse at top,#63374b,#251822 75%) !important;
+    border: 1px solid #75485b !important;
+    box-shadow: inset 0 0 0 3px #20131e80;
+    color: #f1e4e9;
+}
+
+.nf-lady #bares .bapj b {
+    font-family: Georgia,serif;
+    color: #f1e4e9;
+}
+
+.nf-lady #bares .bapj i {
+    color: #dba4ba;
+}
+
+.nf-lady #bares .bapj p {
+    line-height: 1.6;
+}
+
+.nf-lady .nf-lady #bacrono .nfentry {
+    background: linear-gradient(100deg,#392332,#211722) !important;
+    border: 1px solid #4d3041;
+}
+
+.nf-lady .nf-lady #bacrono .nfyear {
+    background: linear-gradient(100deg,#301d2b,#49283b,#301d2b) !important;
+    border-block: 1px solid #70485a;
+}
+
+.nf-lady .bairistext {
+    background: transparent !important;
+}
+
+.nf-lady #bainventario span[data-tooltip-head] {
+    background: linear-gradient(145deg,#432638,#211722) !important;
+    border: 1px solid #684253;
+    color: #efd6e1 !important;
+}
+
+.nf-lady #bainventario span[data-tooltip-head] i {
+    color: #d29d4d !important;
+}
+
+.nf-lady #bacrono .nfhead {
+    text-align: center;
+    padding: 12px 4px;
+    line-height: 1.5;
+}
+
+.nf-lady #bacrono .nfhead img {
+    width: 240px;
+    max-width: 95%;
+    height: auto;
+}
+
+.nf-lady #bacrono .nfyear {
+    text-align: center;
+    background: #21191d;
+    padding: 10px;
+    color: #D29D4D;
+    font: italic 22px Georgia;
+    margin: 12px 0;
+}
+
+.nf-lady #bacrono .nfyear small {
+    display: block;
+    font: 9px Arial;
+    letter-spacing: 3px;
+    color: #D18AAF;
+}
+
+.nf-lady #bacrono .nfmonth {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #D29D4D;
+    font: italic 17px Georgia;
+    margin: 12px 0 8px;
+}
+
+.nf-lady #bacrono .nfmonth:before,.nf-lady #bacrono .nfmonth:after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid #6e5540;
+}
+
+.nf-lady #bacrono .nfentry {
+    display: grid;
+    grid-template-columns: 42px minmax(0,1fr) 18px;
+    align-items: center;
+    gap: 8px;
+    background: #1b171a;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+    text-align: left;
+}
+
+.nf-lady #bacrono .nfdate {
+    text-align: center;
+    border-right: 1px solid #59434c;
+    color: #D29D4D;
+    font: italic 19px Georgia;
+}
+
+.nf-lady #bacrono .nfdate small {
+    display: block;
+    font: 9px Arial;
+    color: #a48c91;
+}
+
+.nf-lady #bacrono .nfentry a {
+    display: block;
+    color: #E9CFDC !important;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.nf-lady #bacrono .nfentry i {
+    display: block;
+    color: #B6A9AF;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.nf-lady #bacrono .nfentry b {
+    display: block;
+    color: #C6A36C;
+    font-size: 9px;
+    font-weight: normal;
+}
+
+.nf-lady #bacrono .nfentry em {
+    position: static !important;
+    margin: 0 !important;
+    font-size: 12px !important;
+    color: #D29D4D !important;
+}
+
+.nf-lady #bacrono .nfentry .fa-heart {
+    color: #D18AAF !important;
+}
+
+.nf-lady #bacrono .nfentry .fa-times {
+    color: #999 !important;
+}
+
+.nf-lady .nfcurve {
+    display: block;
+    width: 90%;
+    height: 30px;
+    margin: 10px auto;
+    background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20320%2035%22%3E%3Cpath%20fill%3D%22%23D29D4D%22%20d%3D%22M5%205%20Q75%2029%20143%2016%20Q75%2035%205%205%20M315%205%20Q245%2029%20177%2016%20Q245%2035%20315%205%22%2F%3E%3Cpath%20d%3D%22M160%2025%20C136%209%20151%202%20160%2012%20C169%202%20184%209%20160%2025Z%22%20fill%3D%22none%22%20stroke%3D%22%23D18AAF%22%20stroke-width%3D%221.2%22%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat;
+}
+
+.nf-lady #bares h,.nf-lady #bacrono .nfmonth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+}
+
+.nf-lady #bares h:before,.nf-lady #bares h:after,.nf-lady #bacrono .nfmonth:before,.nf-lady #bacrono .nfmonth:after {
+    content: "";
+    flex: 1;
+    min-width: 12px;
+    height: 6px;
+    border: 0;
+    background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20140%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%3E%3Cstop%20stop-color%3D%22%2396724F%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23EACB91%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2396724F%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M0%205%20Q70%20-1%20140%205%20Q70%2011%200%205%22%20fill%3D%22url%28%23g%29%22%2F%3E%3C%2Fsvg%3E") center/100% 100% no-repeat;
+}
+
+.nf-lady .nfdoves {
+    text-align: center;
+    color: #E9CFDC;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 8px auto;
+}
+
+.nf-lady .nfdoves em {
+    position: static !important;
+    margin: 0 !important;
+    color: #E9CFDC !important;
+    font-size: 24px !important;
+}
+
+.nf-lady .nfdoves span {
+    color: #D18AAF;
+}
+
+.nf-lady .nfsummary {
+    margin: 20px 0;
+    padding: 14px;
+    border: 3px double #96724f;
+    background: linear-gradient(135deg,#402636,#21151d);
+    text-align: center;
+    color: #e9cfdc;
+}
+
+.nf-lady .nfsummary strong {
+    display: block;
+    font: italic 30px Georgia;
+}
+
+.nf-lady .nfsummary small {
+    color: #D29D4D;
+}
+
+.nf-lady .nfbar {
+    display: flex;
+    justify-content: space-between;
+    margin: 9px 0;
+    border-bottom: 1px solid #634252;
+    padding-bottom: 4px;
+}
+
+.nf-lady .batabs span.active {
+    box-shadow: inset 0 2px #D29D4D,inset 0 0 12px #d18aaf55;
+}
+
+.nf-lady #bacrono .nfyear {
+    border: 3px double #96724f;
+}
+
+.nf-lady #bares .bapj {
+    border-color: var(--group,#75485b) !important;
+}
