@@ -4,8 +4,8 @@
 
 .ww-rol {
   width: 92%;
-  max-width: 750px;
-  margin: 25px auto;
+  max-width: 850px;
+  margin: 20px auto;
   box-sizing: border-box;
   text-align: justify;
 }
@@ -21,7 +21,7 @@
 }
 
 .ww-inicio {
-  margin: 0 auto 25px;
+  margin: 0 auto 18px;
 }
 
 /* TÍTULO */
@@ -37,10 +37,10 @@
 
 .ww-datos {
   font-family: Georgia, serif;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: normal;
   letter-spacing: 1px;
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 /* LÍNEAS ORNAMENTALES */
@@ -52,7 +52,7 @@
   gap: 10px;
   width: 100%;
   max-width: 580px;
-  margin: 18px auto;
+  margin: 14px auto;
 }
 
 .ww-linea::before,
@@ -122,7 +122,7 @@
 .ww-final {
   width: 100%;
   max-width: 260px;
-  margin: 25px auto 0;
+  margin: 18px auto 0;
 }
 
 .ww-final .ww-linea {
