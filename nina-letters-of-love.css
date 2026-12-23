@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+.nll {
+  width: 100%;
+  max-width: 650px;
+  margin: 15px auto;
+  padding: 8px;
+  box-sizing: border-box;
+  background: #191518;
+  border: 1px solid #59434c;
+  color: #d8cdd2;
+}
+
+.nll * {
+  box-sizing: border-box;
+}
+
+.nll-marco {
+  border: 1px solid #785461;
+  padding: 18px;
+}
+
+.nll-cabecera {
+  text-align: center;
+  padding-bottom: 15px;
+}
+
+.nll-superior {
+  width: 85%;
+  max-width: 340px;
+  aspect-ratio: 340 / 100;
+  margin: 0 auto 8px;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 100'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' stroke-width='1' fill='none'%3E%3Cpath d='M5 48 C35 90 55 10 90 34 S120 65 145 46 M15 50 C45 50 15 12 42 20 S55 44 39 39 M48 57 C68 79 89 57 74 45 S54 52 67 59 M86 33 C66 4 112 0 104 19 S86 19 94 10 M100 49 C120 85 142 63 130 53 M10 60 Q55 96 95 64 T145 57'/%3E%3Cg transform='translate(40 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(64 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(88 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(112 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Ccircle cx='20' cy='55' r='3' fill='%23ead8b8'/%3E%3Ccircle cx='75' cy='75' r='2.5' fill='%23ead8b8'/%3E%3Ccircle cx='117' cy='36' r='3' fill='%23d6a0b7'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(340 0) scale(-1 1)'/%3E%3Cpath d='M170 83 C155 69 131 52 133 33 C134 13 158 9 170 29 C182 9 206 13 207 33 C209 52 185 69 170 83Z' fill='%23a96988' stroke='%23d9b77e' stroke-width='1.5'/%3E%3Cpath d='M170 29 L149 39 L158 61 L170 83 L182 61 L191 39Z' fill='%23d6a0b7' stroke='%23f3d5e2' stroke-width='.7'/%3E%3Cpath d='M133 33 L149 39 L142 19 L170 29 L198 19 L191 39 L207 33 M149 39 L191 39 M158 61 L182 61 M170 29 L170 83' stroke='%23f3d5e2' stroke-width='.7' fill='none'/%3E%3Ccircle cx='170' cy='91' r='3' fill='%23ead8b8'/%3E%3C/svg%3E");
+}
+
+.nll-personaje {
+  font: 9px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #bfa176;
+}
+
+.nll-titulo {
+  font-family: 'Great Vibes', Georgia, serif;
+  font-size: 38px;
+  font-weight: normal;
+  line-height: 1.3;
+  color: #dfb6c8;
+  margin: 8px 0 12px;
+}
+
+.nll-datos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #bfa176;
+}
+
+.nll-punto {
+  color: #c98ba5;
+}
+
+.nll-linea {
+  height: 1px;
+  background: linear-gradient(
+    90deg, transparent, #a47b89, transparent
+  );
+}
+
+.nll-texto {
+  background: transparent;
+  padding: 20px 8px;
+  color: #d8cdd2;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+
+.nll-inferior {
+  width: 75%;
+  max-width: 280px;
+  aspect-ratio: 300 / 55;
+  margin: 0 auto;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 55'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' fill='none'%3E%3Cpath d='M8 18 Q45 48 75 22 T140 25 M30 30 C10 0 60 0 50 18 M70 25 Q85 50 100 35 T135 28 M90 17 Q100 0 120 14'/%3E%3Cpath d='M65 29 Q42 48 39 32 Q50 20 65 29' fill='%23937654' fill-opacity='.3'/%3E%3Ccircle cx='80' cy='25' r='2.5' fill='%23ead8b8'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(300 0) scale(-1 1)'/%3E%3Cpath d='M150 43 C115 18 140 4 150 20 C160 4 185 18 150 43Z' fill='%23a96988' stroke='%23c6a36c'/%3E%3Cpath d='M150 20 L137 25 L150 43 L163 25 Z M137 25 H163 M150 20 V43' stroke='%23f3d5e2' stroke-width='.5' fill='%23d6a0b7'/%3E%3C/svg%3E");
+}
+
+.nll-pie {
+  text-align: center;
+  font: 8px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #bfa176;
+  padding-top: 5px;
+}
+
+@media (max-width: 480px) {
+  .nll {
+    padding: 5px;
+  }
+
+  .nll-marco {
+    padding: 12px;
+  }
+
+  .nll-titulo {
+    font-size: 32px;
+  }
+
+  .nll-texto {
+    padding: 16px 3px;
+  }
+
+  .nll-datos {
+    font-size: 9px;
+    gap: 6px;
+  }
+}
