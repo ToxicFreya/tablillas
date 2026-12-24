@@ -356,3 +356,24 @@
   .nlt-info{font-size:9px}
   .nlt-adorno{height:42px}
 }
+/* IGUALAR ALTURA DE LAS FICHAS */
+
+.nlt{
+  align-items:stretch;
+}
+
+.nlt-ficha{
+  display:flex;
+  flex-direction:column;
+}
+
+.nlt-interior{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.nlt-pie{
+  margin-top:auto;
+  padding-top:8px;
+}
