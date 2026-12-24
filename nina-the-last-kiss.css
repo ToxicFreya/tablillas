@@ -1,497 +1,151 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap');
 
-.ntk {
-  --rosa: #c98ba5;
-  --claro: #e2b0c5;
-  --oro: #bfa176;
-  --borde: #59434c;
-  width: 100%;
-  max-width: 650px;
-  margin: 15px auto;
-  padding: 5px;
-  background: #171317;
-  border: 1px solid var(--oro);
-  color: #d8cdd2;
-  font: 11px/1.5 Georgia, serif;
-}
+.ntk{--rosa:#c98ba5;--claro:#e2b0c5;--oro:#bfa176;--borde:#59434c;width:100%;max-width:650px;margin:15px auto;padding:5px;background:#171317;border:1px solid var(--oro);color:#d8cdd2;font:11px/1.5 Georgia,serif}
+.ntk,.ntk *{box-sizing:border-box}
+.ntk-marco{border:1px solid var(--borde);padding:15px}
+.ntk-cabecera,.ntk-pie{text-align:center}
+.ntk-titulo{font:italic 500 38px/1.2 'Cormorant Garamond',Georgia,serif;color:var(--claro)}
+.ntk-titulo::before{content:"The Last Kiss"}
+.ntk-frase{color:var(--rosa);font-style:italic}
+.ntk-frase::before{content:"Love is not always merciful."}
+.ntk-mini{font:8px/1.6 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--oro)}
+.ntk-sello::before{content:"Aphrodite · Cabin X"}
 
-.ntk, .ntk * {
-  box-sizing: border-box;
-}
+/* ORNAMENTOS */
 
-.ntk-marco {
-  border: 1px solid var(--borde);
-  padding: 15px;
-}
+.ntk-superior{width:85%;max-width:340px;aspect-ratio:340/100;margin:auto;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 100'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' stroke-width='.9' fill='none'%3E%3Cpath d='M5 48 C35 90 55 10 90 34 S120 65 145 46 M15 50 C45 50 15 12 42 20 S55 44 39 39 M48 57 C68 79 89 57 74 45 S54 52 67 59 M86 33 C66 4 112 0 104 19 S86 19 94 10 M100 49 C120 85 142 63 130 53 M10 60 Q55 96 95 64 T145 57'/%3E%3Cg transform='translate(40 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(64 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(88 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(112 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Ccircle cx='20' cy='55' r='3' fill='%23ead8b8'/%3E%3Ccircle cx='75' cy='75' r='2.5' fill='%23ead8b8'/%3E%3Ccircle cx='117' cy='36' r='3' fill='%23d6a0b7'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(340 0) scale(-1 1)'/%3E%3Cpath d='M170 85 C155 69 131 52 133 33 C134 13 158 9 170 29 C182 9 206 13 207 33 C209 52 185 69 170 85Z' fill='%23a96988' stroke='%23d9b77e' stroke-width='1.5'/%3E%3Cpath d='M170 29 L149 39 L158 61 L170 85 L182 61 L191 39Z' fill='%23d6a0b7' stroke='%23f3d5e2' stroke-width='.7'/%3E%3Cpath d='M133 33 L149 39 L142 19 L170 29 L198 19 L191 39 L207 33 M149 39 H191 M158 61 H182' stroke='%23f3d5e2' stroke-width='.7' fill='none'/%3E%3Cpath d='M170 29 L163 43 L176 53 L165 66 L170 85' stroke='%2359434c' stroke-width='2' fill='none'/%3E%3Ccircle cx='170' cy='93' r='3' fill='%23ead8b8'/%3E%3C/svg%3E")}
 
-.ntk-cabecera, .ntk-pie {
-  text-align: center;
-}
+.ntk-inferior{width:65%;max-width:280px;aspect-ratio:300/55;margin:12px auto 4px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 55'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' fill='none'%3E%3Cpath d='M8 18 Q45 48 75 22 T140 25 M30 30 C10 0 60 0 50 18 M70 25 Q85 50 100 35 T135 28 M90 17 Q100 0 120 14'/%3E%3Cpath d='M65 29 Q42 48 39 32 Q50 20 65 29' fill='%23937654' fill-opacity='.3'/%3E%3Ccircle cx='80' cy='25' r='2.5' fill='%23ead8b8'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(300 0) scale(-1 1)'/%3E%3Cpath d='M150 43 C115 18 140 4 150 20 C160 4 185 18 150 43Z' fill='%23a96988' stroke='%23c6a36c'/%3E%3Cpath d='M150 20 L137 25 L150 43 L163 25 Z M137 25 H163 M150 20 V43' stroke='%23f3d5e2' stroke-width='.5' fill='%23d6a0b7'/%3E%3C/svg%3E")}
 
-.ntk-titulo {
-  font: italic 500 38px/1.2 'Cormorant Garamond', Georgia, serif;
-  color: var(--claro);
-}
+/* COLORES */
 
-.ntk-mini {
-  font: 8px/1.6 Arial, sans-serif;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--oro);
-}
+.ntk-nina{--acento:#c98ba5;--texto:#e2b0c5;--panel:#251d24;--fondo:#30212a;--marco:#59434c}
+.ntk-pnj{--acento:#c6a36c;--texto:#d4b588;--panel:#251f19;--fondo:#30281d;--marco:#594b37}
+.ntk-seccion{display:flex;align-items:center;gap:10px;margin:15px 0 10px;font:9px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--oro)}
+.ntk-seccion::before,.ntk-seccion::after{content:"";flex:1;height:1px;background:var(--borde)}
 
-.ntk-frase {
-  color: var(--rosa);
-  font-style: italic;
-  font-size: 11px;
-}
+/* COMBATIENTES */
 
-/* ORNAMENTACION SUPERIOR */
+.ntk-ficha{background:var(--panel);border:1px solid var(--marco);padding:12px;margin:10px 0}
+.ntk-identidad{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ntk-nombre{font:italic 500 27px/1.2 'Cormorant Garamond',Georgia,serif;color:var(--texto)}
+.ntk-info{font-size:10px;color:var(--acento)}
+.ntk-nina .ntk-nombre::before{content:"Nina I. Fontaine"}
+.ntk-nina .ntk-info::before{content:"Nivel 2 · Afrodita\A Líder de Cabaña #10";white-space:pre-line}
+.ntk-nina .ntk-identidad .ntk-mini:first-child::before{content:"Lady Fontaine"}
+.ntk-pnj .ntk-identidad .ntk-mini:first-child::before{content:"Adversarius"}
+.ntk-vida{text-align:right;flex-shrink:0}
+.ntk-vida::after{content:"Vitalidad";display:block;font:8px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--oro)}
+.ntk-vida b{display:block;font:27px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--texto)!important}
+.ntk-barra{height:9px;border:1px solid var(--oro);background:var(--fondo);border-radius:2px;overflow:hidden;margin:10px 0}
+.ntk-barra i{display:block;height:100%;max-width:100%;background:var(--acento)}
+.ntk-combate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ntk-resultado{background:#171317;border:1px solid var(--marco);padding:8px 10px}
+.ntk-resultado b{display:flex;align-items:center;gap:6px;justify-content:space-between;font:30px/1 'Cormorant Garamond',Georgia,serif;color:var(--texto)!important}
+.ntk-resultado b::before{content:attr(data-tipo);font:11px Georgia,serif;color:var(--acento);margin-right:auto}
+.ntk-resultado b::after{content:"";order:-1;width:18px;height:18px;background:var(--acento);mask:var(--icono) center/contain no-repeat;-webkit-mask:var(--icono) center/contain no-repeat}
+.ntk-resultado small{display:block;color:var(--acento);font-size:10px;margin-top:5px}
+.ntk-ataque{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 17.5 3 6V3h3l11.5 11.5 M13 19l6-6 M16 16l4 4 M19 21l2-2 M9.5 17.5 21 6V3h-3L6.5 14.5 M5 13l6 6 M8 16l-4 4 M3 19l2 2'/%3E%3C/svg%3E")}
+.ntk-defensa{--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 2 21 6v6c0 5-5 9-9 11-4-2-9-6-9-11V6Z'/%3E%3C/svg%3E")}
 
-.ntk-superior {
-  width: 85%;
-  max-width: 340px;
-  aspect-ratio: 340/100;
-  margin: auto;
-  background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 100'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' stroke-width='.9' fill='none'%3E%3Cpath d='M5 48 C35 90 55 10 90 34 S120 65 145 46 M15 50 C45 50 15 12 42 20 S55 44 39 39 M48 57 C68 79 89 57 74 45 S54 52 67 59 M86 33 C66 4 112 0 104 19 S86 19 94 10 M100 49 C120 85 142 63 130 53 M10 60 Q55 96 95 64 T145 57'/%3E%3Cg transform='translate(40 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(64 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(88 61) rotate(-35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Cg transform='translate(112 39) rotate(35)'%3E%3Cpath d='M0 0 Q-13 -14 0 -25 Q13 -14 0 0' fill='%23bfa176' fill-opacity='.2'/%3E%3Cpath d='M0 0 V-20'/%3E%3C/g%3E%3Ccircle cx='20' cy='55' r='3' fill='%23ead8b8'/%3E%3Ccircle cx='75' cy='75' r='2.5' fill='%23ead8b8'/%3E%3Ccircle cx='117' cy='36' r='3' fill='%23d6a0b7'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(340 0) scale(-1 1)'/%3E%3Cpath d='M170 85 C155 69 131 52 133 33 C134 13 158 9 170 29 C182 9 206 13 207 33 C209 52 185 69 170 85Z' fill='%23a96988' stroke='%23d9b77e' stroke-width='1.5'/%3E%3Cpath d='M170 29 L149 39 L158 61 L170 85 L182 61 L191 39Z' fill='%23d6a0b7' stroke='%23f3d5e2' stroke-width='.7'/%3E%3Cpath d='M133 33 L149 39 L142 19 L170 29 L198 19 L191 39 L207 33 M149 39 H191 M158 61 H182' stroke='%23f3d5e2' stroke-width='.7' fill='none'/%3E%3Cpath d='M170 29 L163 43 L176 53 L165 66 L170 85' stroke='%2359434c' stroke-width='2' fill='none'/%3E%3Ccircle cx='170' cy='93' r='3' fill='%23ead8b8'/%3E%3C/svg%3E");
-}
+/* PESTAÑAS */
 
-/* ORNAMENTACION INFERIOR */
-
-.ntk-inferior {
-  width: 65%;
-  max-width: 280px;
-  aspect-ratio: 300/55;
-  margin: 12px auto 4px;
-  background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 55'%3E%3Cdefs%3E%3Cg id='f' stroke='%23c6a36c' fill='none'%3E%3Cpath d='M8 18 Q45 48 75 22 T140 25 M30 30 C10 0 60 0 50 18 M70 25 Q85 50 100 35 T135 28 M90 17 Q100 0 120 14'/%3E%3Cpath d='M65 29 Q42 48 39 32 Q50 20 65 29' fill='%23937654' fill-opacity='.3'/%3E%3Ccircle cx='80' cy='25' r='2.5' fill='%23ead8b8'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23f'/%3E%3Cuse href='%23f' transform='translate(300 0) scale(-1 1)'/%3E%3Cpath d='M150 43 C115 18 140 4 150 20 C160 4 185 18 150 43Z' fill='%23a96988' stroke='%23c6a36c'/%3E%3Cpath d='M150 20 L137 25 L150 43 L163 25 Z M137 25 H163 M150 20 V43' stroke='%23f3d5e2' stroke-width='.5' fill='%23d6a0b7'/%3E%3C/svg%3E");
-}
-
-/* SEPARADORES */
-
-.ntk-linea {
-  height: 1px;
-  margin: 12px 0;
-  background: linear-gradient(90deg, transparent, var(--oro), transparent);
-}
-
-.ntk-seccion {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 15px 0 10px;
-  font: 9px Arial, sans-serif;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--oro);
-}
-
-.ntk-seccion::before,
-.ntk-seccion::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--borde);
-}
-
-/* COLORES DE COMBATIENTES */
-
-.ntk-nina {
-  --acento: #c98ba5;
-  --texto: #e2b0c5;
-  --panel: #251d24;
-  --fondo: #30212a;
-  --marco: #59434c;
-}
-
-.ntk-pnj {
-  --acento: #c6a36c;
-  --texto: #d4b588;
-  --panel: #251f19;
-  --fondo: #30281d;
-  --marco: #594b37;
-}
-
-/* TARJETAS DE COMBATE */
-
-.ntk-ficha {
-  background: var(--panel);
-  border: 1px solid var(--marco);
-  padding: 12px;
-  margin: 10px 0;
-}
-
-.ntk-identidad {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.ntk-nombre {
-  font: italic 500 27px/1.2 'Cormorant Garamond', Georgia, serif;
-  color: var(--texto);
-}
-
-.ntk-info {
-  font-size: 10px;
-  color: var(--acento);
-}
-
-.ntk-vida {
-  text-align: right;
-  flex-shrink: 0;
-}
-
-.ntk-vida b {
-  display: block;
-  font: 27px/1.1 'Cormorant Garamond', Georgia, serif;
-  color: var(--texto) !important;
-}
-
-.ntk-barra {
-  height: 9px;
-  border: 1px solid var(--oro);
-  background: var(--fondo);
-  border-radius: 2px;
-  overflow: hidden;
-  margin: 10px 0;
-}
-
-.ntk-barra i {
-  display: block;
-  height: 100%;
-  max-width: 100%;
-  background: var(--acento);
-  transition: width .3s ease;
-}
-
-/* ATAQUE Y DEFENSA */
-
-.ntk-combate {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.ntk-resultado {
-  background: #171317;
-  border: 1px solid var(--marco);
-  padding: 8px 10px;
-}
-
-.ntk-resultado-cabecera {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.ntk-resultado-cabecera b {
-  margin-left: auto;
-  font: 30px/1 'Cormorant Garamond', Georgia, serif;
-  color: var(--texto) !important;
-}
-
-.ntk-etiqueta {
-  font-size: 11px;
-  color: var(--acento);
-}
-
-.ntk-formula {
-  font-size: 10px;
-  color: var(--acento);
-  margin-top: 5px;
-}
-
-.ntk-icono {
-  display: inline-block;
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  background: currentColor;
-  color: var(--acento, #bfa176);
-  mask: var(--icono) center/contain no-repeat;
-  -webkit-mask: var(--icono) center/contain no-repeat;
-}
-
-.ntk-ataque {
-  --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 17.5 3 6V3h3l11.5 11.5 M13 19l6-6 M16 16l4 4 M19 21l2-2 M9.5 17.5 21 6V3h-3L6.5 14.5 M5 13l6 6 M8 16l-4 4 M3 19l2 2'/%3E%3C/svg%3E");
-}
-
-.ntk-defensa {
-  --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'%3E%3Cpath d='M12 2 21 6v6c0 5-5 9-9 11-4-2-9-6-9-11V6Z'/%3E%3C/svg%3E");
-}
-
-/* EXPEDIENTE INTERACTIVO */
-
-.ntk-expediente {
-  position: relative;
-}
-
-.ntk-expediente > input {
-  position: absolute;
-  opacity: 0;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: 0;
-}
-
-.ntk-personajes {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 5px;
-  margin-bottom: 6px;
-}
-
-.ntk-personajes label {
-  display: block;
-  text-align: center;
-  padding: 8px;
-  background: #211b20;
-  border: 1px solid var(--borde);
-  cursor: pointer;
-  font: italic 500 22px 'Cormorant Garamond', Georgia, serif;
-  transition: .2s;
-}
-
-.ntk-personajes label:first-child {
-  color: #e2b0c5;
-}
-
-.ntk-personajes label:last-child {
-  color: #d4b588;
-}
-
-.ntk-e1:checked ~ .ntk-personajes label:first-child {
-  background: #49303e;
-  border-color: var(--oro);
-}
-
-.ntk-e2:checked ~ .ntk-personajes label:last-child {
-  background: #453722;
-  border-color: var(--oro);
-}
-
-.ntk-menu {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 5px;
-  margin-bottom: 12px;
-}
-
-.ntk-menu label {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  padding: 9px 3px;
-  background: #211b20;
-  border: 1px solid var(--borde);
-  color: var(--oro);
-  font: 10px Arial, sans-serif;
-  cursor: pointer;
-  transition: .2s;
-}
-
-.ntk-menu label:hover,
-.ntk-personajes label:hover {
-  border-color: var(--oro);
-}
-
-.ntk-menu label::before {
-  content: "";
-  width: 18px;
-  height: 18px;
-  background: currentColor;
-  mask: var(--icono) center/contain no-repeat;
-  -webkit-mask: var(--icono) center/contain no-repeat;
-}
-
-.ntk-menu label:nth-child(1) {
-  --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M4 20V13 M12 20V4 M20 20V9'/%3E%3C/svg%3E");
-}
-
-.ntk-menu label:nth-child(2) {
-  --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 21 4 13C-2 7 6 0 12 7 18 0 26 7 20 13Z'/%3E%3C/svg%3E");
-}
-
-.ntk-menu label:nth-child(3) {
-  --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 2 21 6v6c0 5-5 9-9 11-4-2-9-6-9-11V6Z'/%3E%3C/svg%3E");
-}
-
-.ntk-t1:checked ~ .ntk-menu label:nth-child(1),
-.ntk-t2:checked ~ .ntk-menu label:nth-child(2),
-.ntk-t3:checked ~ .ntk-menu label:nth-child(3) {
-  background: #30212a;
-  border-color: var(--oro);
-  color: #e2b0c5;
-}
-
-.ntk-panel {
-  display: none;
-}
-
-.ntk-e1:checked ~ .ntk-t1:checked ~ .ntk-n1,
-.ntk-e1:checked ~ .ntk-t2:checked ~ .ntk-n2,
-.ntk-e1:checked ~ .ntk-t3:checked ~ .ntk-n3,
-.ntk-e2:checked ~ .ntk-t1:checked ~ .ntk-m1,
-.ntk-e2:checked ~ .ntk-t2:checked ~ .ntk-m2,
-.ntk-e2:checked ~ .ntk-t3:checked ~ .ntk-m3 {
-  display: block;
-  animation: ntk-aparecer .25s ease;
-}
-
-@keyframes ntk-aparecer {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
+.ntk-expediente{position:relative}
+.ntk-expediente>input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.ntk-personajes,.ntk-menu{display:grid;gap:5px;margin-bottom:8px}
+.ntk-personajes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ntk-menu{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ntk-personajes label,.ntk-menu label{display:block;text-align:center;background:#211b20;border:1px solid var(--borde);padding:8px;cursor:pointer;color:var(--oro);transition:.2s}
+.ntk-personajes label{font:italic 500 22px 'Cormorant Garamond',Georgia,serif}
+.ntk-personajes label:first-child{color:#e2b0c5}
+.ntk-personajes label:last-child{color:#d4b588}
+.ntk-menu label{font:10px Arial,sans-serif}
+.ntk-menu label::before{content:"";display:block;width:18px;height:18px;margin:0 auto 5px;background:currentColor;mask:var(--icono) center/contain no-repeat;-webkit-mask:var(--icono) center/contain no-repeat}
+.ntk-menu label:nth-child(1){--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M4 20V13 M12 20V4 M20 20V9'/%3E%3C/svg%3E")}
+.ntk-menu label:nth-child(2){--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 21 4 13C-2 7 6 0 12 7 18 0 26 7 20 13Z'/%3E%3C/svg%3E")}
+.ntk-menu label:nth-child(3){--icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 2 21 6v6c0 5-5 9-9 11-4-2-9-6-9-11V6Z'/%3E%3C/svg%3E")}
+.ntk-e1:checked~.ntk-personajes label:first-child,.ntk-t1:checked~.ntk-menu label:nth-child(1),.ntk-t2:checked~.ntk-menu label:nth-child(2),.ntk-t3:checked~.ntk-menu label:nth-child(3){background:#49303e;border-color:var(--oro);color:var(--claro)}
+.ntk-e2:checked~.ntk-personajes label:last-child{background:#453722;border-color:var(--oro)}
+.ntk-personajes label:hover,.ntk-menu label:hover{border-color:var(--oro)}
+.ntk-panel{display:none}
+.ntk-e1:checked~.ntk-t1:checked~.ntk-n1,.ntk-e1:checked~.ntk-t2:checked~.ntk-n2,.ntk-e1:checked~.ntk-t3:checked~.ntk-n3,.ntk-e2:checked~.ntk-t1:checked~.ntk-m1,.ntk-e2:checked~.ntk-t2:checked~.ntk-m2,.ntk-e2:checked~.ntk-t3:checked~.ntk-m3{display:block;animation:ntk-aparecer .25s ease}
+@keyframes ntk-aparecer{from{opacity:0}to{opacity:1}}
 
 /* ATRIBUTOS */
 
-.ntk-stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px;
+.ntk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.ntk-stats b{display:block;text-align:center;background:var(--panel);border:1px solid var(--marco);padding:10px 3px;font:28px 'Cormorant Garamond',Georgia,serif;color:var(--texto)!important}
+.ntk-stats b::before{content:attr(data-icon);display:block;font-size:20px;color:var(--acento)}
+.ntk-stats b::after{content:attr(data-stat);display:block;color:var(--oro);font:9px Arial,sans-serif}
+.ntk-base b:nth-child(1)::before{content:"†"}
+.ntk-base b:nth-child(2)::before{content:"✧"}
+.ntk-base b:nth-child(3)::before{content:"◇"}
+.ntk-base b:nth-child(4)::before{content:"➳"}
+.ntk-base b:nth-child(5)::before{content:"§"}
+.ntk-base b:nth-child(6)::before{content:"♡"}
+.ntk-base b:nth-child(1)::after{content:"Fuerza"}
+.ntk-base b:nth-child(2)::after{content:"Poder divino"}
+.ntk-base b:nth-child(3)::after{content:"Resistencia"}
+.ntk-base b:nth-child(4)::after{content:"Destreza"}
+.ntk-base b:nth-child(5)::after{content:"Sabiduría"}
+.ntk-base b:nth-child(6)::after{content:"Control"}
+
+/* REGISTROS */
+
+.ntk-caja{background:var(--panel);border:1px solid var(--marco);padding:10px;margin:8px 0;overflow-wrap:anywhere}
+.ntk-dato{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;color:var(--texto)}
+.ntk-dato+.ntk-dato{border-top:1px solid var(--marco)}
+.ntk-dato::before{content:attr(data-campo);color:var(--acento);font-size:10px}
+.ntk-campo{padding:8px 0}
+.ntk-campo+.ntk-campo{border-top:1px solid var(--marco)}
+.ntk-campo::before{content:attr(data-campo);display:block;margin-bottom:5px;font:9px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--acento)}
+.ntk-corazones{color:var(--texto);font-size:23px;letter-spacing:3px}
+.ntk details{margin:6px 0;background:#211b20;border:1px solid var(--marco)}
+.ntk summary{padding:10px;color:var(--texto);font-size:12px;cursor:pointer}
+.ntk details[open]>summary{border-bottom:1px solid var(--marco)}
+.ntk details p{margin:0;padding:10px;font-size:11px;line-height:1.6}
+.ntk details p+p{border-top:1px solid var(--marco)}
+.ntk details p b{display:block;color:var(--texto)!important;font:italic 500 17px 'Cormorant Garamond',Georgia,serif;margin-bottom:5px}
+
+/* HABILIDADES PERMANENTES DE NINA */
+
+.ntk-activa::after,.ntk-pasiva::after{display:block;white-space:pre-wrap;padding:12px;font-size:11px;line-height:1.7;color:#d8cdd2}
+
+.ntk-activa::after{
+content:
+"VOZ IRRESISTIBLE\A Utiliza Charmspeak para imponer una orden breve como «detente», «mírame» o «suéltalo». Mecánica: consume 1 uso de Poder Divino. El objetivo queda Provocado hacia una instrucción compatible durante su siguiente acción. Con una cara de Efecto, además queda Inestable 2 turnos. Puede Contrarrestarse con Control.\A\A"
+"DISTRACCIÓN DIVINA\A Intensifica fascinación, inseguridad o deseo para romper concentración. Mecánica: consume 1 uso de Poder Divino y aplica Debilitado. Con una cara de Efecto, el objetivo queda además Desafortunado en su próxima tirada. Puede Contrarrestarse con Control.\A\A"
+"CORAZÓN QUEBRADO\A Amplifica temporalmente una emoción afectiva dolorosa ya presente. Mecánica: consume 1 uso de Poder Divino. El objetivo queda bajo Miedo durante 1 turno. Requiere que exista narrativamente una emoción o vínculo que pueda utilizarse y puede Contrarrestarse con Control.\A\A"
+"GLAMOUR EVASIVO\A Distorsiona su apariencia y posición aparente durante unos segundos. Mecánica: consume la acción y no Poder Divino. Obtiene En Guardia y su siguiente Esquive antes del final de su próximo turno reduce 1 punto adicional.\A\A"
+"LAZO AFECTIVO\A Refuerza temporalmente un vínculo positivo real con un aliado. Mecánica: consume 1 uso de Poder Divino. El aliado obtiene Afortunado en su próxima tirada de ataque, Dado de Defensa (DD) o prueba enfrentada de Control con DE. Un mismo aliado solo puede beneficiarse una vez por combate."
 }
 
-.ntk-stat {
-  text-align: center;
-  background: var(--panel);
-  border: 1px solid var(--marco);
-  padding: 10px 3px;
+.ntk-pasiva::after{
+content:
+"LECTURA EMOCIONAL\A Identifica estados emocionales de personajes perceptibles. La primera vez por combate que Contrarresta un poder emocional obtiene +1 Control; no concede una reacción adicional.\A\A"
+"PRESENCIA CAUTIVADORA\A La primera vez por combate que fuera a quedar bajo Miedo por intimidación social o sobrenatural, en su lugar queda Debilitado.\A\A"
+"CORAZÓN PROTEGIDO\A Obtiene +1 Control exclusivamente al Contrarrestar Amokinesis, Charmspeak o manipulación afectiva."
 }
 
-.ntk-stat::before {
-  content: attr(data-icon);
-  display: block;
-  font-size: 20px;
-  color: var(--acento);
+.ntk-activa:not([open])::after,.ntk-pasiva:not([open])::after{display:none}
+
+/* RESPONSIVE */
+
+@media(max-width:480px){
+.ntk-marco{padding:8px}
+.ntk-titulo{font-size:32px}
+.ntk-ficha{padding:9px}
+.ntk-nombre{font-size:23px}
+.ntk-vida b{font-size:23px}
+.ntk-resultado{padding:7px}
+.ntk-resultado b{font-size:25px}
+.ntk-resultado small{font-size:9px}
+.ntk-combate{gap:5px}
+.ntk-menu label{font-size:9px}
+.ntk-stats b::after{font-size:8px}
+.ntk-mini{letter-spacing:1.4px}
 }
 
-.ntk-stat b {
-  display: block;
-  font: 28px 'Cormorant Garamond', Georgia, serif;
-  color: var(--texto) !important;
-}
-
-.ntk-stat small {
-  color: var(--oro);
-  font: 9px Arial, sans-serif;
-}
-
-/* RECURSOS Y REGISTROS */
-
-.ntk-caja {
-  background: var(--panel);
-  border: 1px solid var(--marco);
-  padding: 10px;
-  margin: 8px 0;
-  overflow-wrap: anywhere;
-}
-
-.ntk-dato {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 7px 0;
-}
-
-.ntk-dato + .ntk-dato {
-  border-top: 1px solid var(--marco);
-}
-
-.ntk-dato span {
-  color: var(--acento);
-  font-size: 10px;
-}
-
-.ntk-dato b {
-  font-weight: normal;
-  text-align: right;
-  color: var(--texto) !important;
-}
-
-.ntk-corazones {
-  font-size: 23px;
-  color: var(--texto);
-  letter-spacing: 3px;
-}
-
-.ntk-campo {
-  padding: 8px 0;
-}
-
-.ntk-campo + .ntk-campo {
-  border-top: 1px solid var(--marco);
-}
-
-.ntk-campo b {
-  display: block;
-  margin-bottom: 5px;
-  font: 9px Arial, sans-serif;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--acento) !important;
-}
-
-/* DESPLEGABLES */
-
-.ntk details {
-  margin: 6px 0;
-  background: #211b20;
-  border: 1px solid var(--marco);
-}
-
-.ntk summary {
-  padding: 10px;
-  color: var(--texto);
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.ntk details[open] summary {
-  border-bottom: 1px solid var(--marco);
-}
-
-.ntk details p {
-  margin: 0;
-  padding: 10px;
-  font-size: 11px;
-  line-height: 1.6;
-}
-
-.ntk details p + p {
-  border-top: 1px solid var(--marco);
-}
-
-.ntk details p b {
-  display: block;
-  color: var(--texto) !important;
-  font: italic 500 17px 'Cormorant Garamond', Georgia, serif;
-  margin-bottom: 5px;
-}
-
-/* VERSION MOVIL */
-
-@media (max-width: 480px) {
-  .ntk-marco { padding: 8px; }
-  .ntk-titulo { font-size: 32px; }
-  .ntk-ficha { padding: 9px; }
-  .ntk-nombre { font-size: 23px; }
-  .ntk-vida b { font-size: 23px; }
-  .ntk-resultado { padding: 7px; }
-  .ntk-formula { font-size: 9px; }
-  .ntk-combate { gap: 5px; }
-  .ntk-menu label { font-size: 9px; }
-  .ntk-stat small { font-size: 8px; }
-  .ntk-mini { letter-spacing: 1.4px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .ntk * {
-    animation: none !important;
-    transition: none !important;
-  }
+@media(prefers-reduced-motion:reduce){
+.ntk *{animation:none!important;transition:none!important}
 }
