@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap');
+
+.nlt{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:8px;
+  width:100%;
+  max-width:500px;
+  margin:15px auto;
+  font:11px/1.5 Georgia,serif;
+  color:#d8cdd2;
+}
+
+.nlt,.nlt *{box-sizing:border-box}
+
+.nlt-nina{
+  --acento:#c98ba5;
+  --claro:#e2b0c5;
+  --panel:#30212a;
+  --borde:#59434c;
+}
+
+.nlt-pnj{
+  --acento:#c6a36c;
+  --claro:#d4b588;
+  --panel:#30281d;
+  --borde:#594b37;
+}
+
+.nlt-ficha{
+  min-width:0;
+  background:#171317;
+  border:1px solid var(--acento);
+  padding:4px;
+}
+
+.nlt-interior{
+  border:1px solid var(--borde);
+  padding:9px;
+}
+
+.nlt-cabecera{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.nlt-mini{
+  color:#bfa176;
+  font:8px/1.5 Arial,sans-serif;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.nlt-nombre{
+  color:var(--claro);
+  font:italic 500 24px/1.2 'Cormorant Garamond',Georgia,serif;
+}
+
+.nlt-info{
+  color:var(--acento);
+  font-size:10px;
+}
+
+.nlt-nina .nlt-nombre::before{content:"Nina I. Fontaine"}
+.nlt-nina .nlt-info::before{content:"Nivel 2 · Afrodita"}
+.nlt-nina .nlt-cabecera .nlt-mini::before{content:"Lady Fontaine"}
+.nlt-pnj .nlt-cabecera .nlt-mini::before{content:"Adversarius"}
+
+/* FILIGRANAS Y CORAZON */
+
+.nlt-adorno{
+  width:100%;
+  height:50px;
+  margin:0 auto 5px;
+}
+
+.nlt-nina .nlt-adorno{
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 45'%3E%3Cg fill='none' stroke='%23bfa176' stroke-width='.8'%3E%3Cpath d='M3 20 Q20 40 42 20 T75 22 M12 24 C0 0 40 0 30 17 M40 20 Q50 42 70 27 M177 20 Q160 40 138 20 T105 22 M168 24 C180 0 140 0 150 17 M140 20 Q130 42 110 27'/%3E%3C/g%3E%3Cpath d='M90 39 C48 12 76 0 90 15 C104 0 132 12 90 39Z' fill='%23a96988' stroke='%23bfa176'/%3E%3Cpath d='M90 15 L76 20 L90 39 L104 20 Z M76 20 H104 M90 15 V39' fill='%23d6a0b7' stroke='%23f3d5e2' stroke-width='.6'/%3E%3C/svg%3E");
+}
+
+.nlt-pnj .nlt-adorno{
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 45'%3E%3Cg fill='none' stroke='%23bfa176' stroke-width='.8'%3E%3Cpath d='M3 20 Q20 40 42 20 T75 22 M12 24 C0 0 40 0 30 17 M40 20 Q50 42 70 27 M177 20 Q160 40 138 20 T105 22 M168 24 C180 0 140 0 150 17 M140 20 Q130 42 110 27'/%3E%3C/g%3E%3Cpath d='M90 4 L108 12 L104 28 L90 40 L76 28 L72 12Z' fill='%2330281d' stroke='%23bfa176'/%3E%3Cpath d='M90 9 V33 M80 18 H100' stroke='%23bfa176'/%3E%3C/svg%3E");
+}
+
+/* SEPARADORES */
+
+.nlt-linea{
+  height:1px;
+  margin:9px 0;
+  background:linear-gradient(90deg,transparent,var(--acento),transparent);
+}
+
+.nlt-turno{
+  text-align:center;
+  margin-bottom:7px;
+}
+
+.nlt-turno::before{content:"Uso de turno"}
+
+/* ATAQUE Y DEFENSA */
+
+.nlt-resultado{
+  background:var(--panel);
+  border:1px solid var(--borde);
+  padding:6px 8px;
+  margin:5px 0;
+}
+
+.nlt-resultado b{
+  display:flex;
+  align-items:center;
+  gap:5px;
+  font:25px/1.1 'Cormorant Garamond',Georgia,serif;
+  color:var(--claro)!important;
+}
+
+.nlt-resultado b::before{
+  content:attr(data-tipo);
+  margin-right:auto;
+  color:var(--acento);
+  font:11px Georgia,serif;
+}
+
+.nlt-resultado b::after{
+  content:"";
+  order:-1;
+  width:14px;
+  height:14px;
+  background:#bfa176;
+  mask:var(--icono) center/contain no-repeat;
+  -webkit-mask:var(--icono) center/contain no-repeat;
+}
+
+.nlt-ataque{
+  --icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 17.5 3 6V3h3l11.5 11.5 M13 19l6-6 M16 16l4 4 M19 21l2-2 M9.5 17.5 21 6V3h-3L6.5 14.5 M5 13l6 6 M8 16l-4 4 M3 19l2 2'/%3E%3C/svg%3E");
+}
+
+.nlt-defensa{
+  --icono:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M12 2 21 6v6c0 5-5 9-9 11-4-2-9-6-9-11V6Z'/%3E%3C/svg%3E");
+}
+
+.nlt-resultado small{
+  display:block;
+  color:var(--acento);
+  font-size:10px;
+  margin-top:3px;
+}
+
+/* VITALIDAD */
+
+.nlt-vida{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-top:10px;
+  color:var(--claro);
+  font-size:14px;
+}
+
+.nlt-vida::before{
+  content:"PV";
+  color:#bfa176;
+  font:9px Arial,sans-serif;
+}
+
+.nlt-barra{
+  height:8px;
+  background:var(--panel);
+  border:1px solid #bfa176;
+  margin:4px 0 9px;
+  overflow:hidden;
+}
+
+.nlt-barra i{
+  display:block;
+  height:100%;
+  max-width:100%;
+  background:var(--acento);
+}
+
+/* ESTADISTICAS */
+
+.nlt-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:4px;
+}
+
+.nlt-pnj .nlt-stats{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.nlt-stats b{
+  display:block;
+  background:var(--panel);
+  border:1px solid var(--borde);
+  padding:5px 2px;
+  text-align:center;
+  color:var(--claro)!important;
+  font:23px/1.2 'Cormorant Garamond',Georgia,serif;
+}
+
+.nlt-stats b::before{
+  content:attr(data-stat);
+  display:block;
+  color:#bfa176;
+  font:8px Arial,sans-serif;
+  letter-spacing:1px;
+}
+
+.nlt-nina .nlt-stats b:nth-child(1)::before{content:"FUE"}
+.nlt-nina .nlt-stats b:nth-child(2)::before{content:"PD"}
+.nlt-nina .nlt-stats b:nth-child(3)::before{content:"RES"}
+.nlt-nina .nlt-stats b:nth-child(4)::before{content:"DEX"}
+.nlt-nina .nlt-stats b:nth-child(5)::before{content:"SAB"}
+.nlt-nina .nlt-stats b:nth-child(6)::before{content:"CON"}
+
+/* RECURSOS */
+
+.nlt-recursos{
+  text-align:center;
+  padding:10px 0;
+}
+
+.nlt-corazones{
+  color:var(--claro);
+  font-size:23px;
+  letter-spacing:3px;
+}
+
+.nlt-contador{
+  color:var(--claro);
+  font:24px 'Cormorant Garamond',Georgia,serif;
+}
+
+.nlt-pa::before{content:"PA · +1 Control"}
+.nlt-activacion::before{content:"Contador de activación"}
+
+/* DESPLEGABLES */
+
+.nlt details{
+  border:1px solid var(--borde);
+  background:#211b20;
+  margin:4px 0;
+}
+
+.nlt summary{
+  padding:6px 8px;
+  color:var(--claro);
+  cursor:pointer;
+  font-size:11px;
+}
+
+.nlt details[open]>summary{
+  border-bottom:1px solid var(--borde);
+}
+
+.nlt-contenido{
+  padding:8px;
+  font-size:10px;
+  line-height:1.6;
+  overflow-wrap:anywhere;
+}
+
+.nlt-contenido b{
+  color:var(--acento)!important;
+}
+
+.nlt-dato{
+  padding:5px 0;
+}
+
+.nlt-dato+.nlt-dato{
+  border-top:1px solid var(--borde);
+}
+
+.nlt-dato::before{
+  content:attr(data-campo);
+  display:block;
+  color:var(--acento);
+  font:8px/1.5 Arial,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.5px;
+}
+
+/* CONTENIDO PERMANENTE */
+
+.nlt-bonus::after,
+.nlt-armas::after,
+.nlt-activa::after,
+.nlt-pasiva::after{
+  display:block;
+  padding:8px;
+  white-space:pre-wrap;
+  font-size:10px;
+  line-height:1.6;
+  color:#d8cdd2;
+}
+
+.nlt-bonus::after{
+  content:"PA racial (semidioses)\A +1 Control.";
+}
+
+.nlt-armas::after{
+  content:"ARCO Y FLECHAS\A A gift from my mother, a blessing from love. ♡\A\A DAGAS GEMELAS DE BRONCE CELESTIAL\A In loving memory of Bianca. ♡";
+}
+
+.nlt-activa::after{
+  content:
+  "VOZ IRRESISTIBLE\A Utiliza Charmspeak para imponer una orden breve como «detente», «mírame» o «suéltalo». Mecánica: consume 1 uso de Poder Divino. El objetivo queda Provocado hacia una instrucción compatible durante su siguiente acción. Con una cara de Efecto, además queda Inestable 2 turnos. Puede Contrarrestarse con Control.\A\A"
+  "DISTRACCIÓN DIVINA\A Intensifica fascinación, inseguridad o deseo para romper concentración. Mecánica: consume 1 uso de Poder Divino y aplica Debilitado. Con una cara de Efecto, el objetivo queda además Desafortunado en su próxima tirada. Puede Contrarrestarse con Control.\A\A"
+  "CORAZÓN QUEBRADO\A Amplifica temporalmente una emoción afectiva dolorosa ya presente. Mecánica: consume 1 uso de Poder Divino. El objetivo queda bajo Miedo durante 1 turno. Requiere que exista narrativamente una emoción o vínculo que pueda utilizarse y puede Contrarrestarse con Control.\A\A"
+  "GLAMOUR EVASIVO\A Distorsiona su apariencia y posición aparente durante unos segundos. Mecánica: consume la acción y no Poder Divino. Obtiene En Guardia y su siguiente Esquive antes del final de su próximo turno reduce 1 punto adicional.\A\A"
+  "LAZO AFECTIVO\A Refuerza temporalmente un vínculo positivo real con un aliado. Mecánica: consume 1 uso de Poder Divino. El aliado obtiene Afortunado en su próxima tirada de ataque, Dado de Defensa (DD) o prueba enfrentada de Control con DE. Un mismo aliado solo puede beneficiarse una vez por combate.";
+}
+
+.nlt-pasiva::after{
+  content:
+  "LECTURA EMOCIONAL\A Identifica estados emocionales de personajes perceptibles. La primera vez por combate que Contrarresta un poder emocional obtiene +1 Control; no concede una reacción adicional.\A\A"
+  "PRESENCIA CAUTIVADORA\A La primera vez por combate que fuera a quedar bajo Miedo por intimidación social o sobrenatural, en su lugar queda Debilitado.\A\A"
+  "CORAZÓN PROTEGIDO\A Obtiene +1 Control exclusivamente al Contrarrestar Amokinesis, Charmspeak o manipulación afectiva.";
+}
+
+.nlt details:not([open])::after{
+  display:none;
+}
+
+/* PIE */
+
+.nlt-pie{
+  text-align:center;
+  border-top:1px solid var(--borde);
+  margin-top:10px;
+  padding-top:8px;
+}
+
+.nlt-nina .nlt-pie::before{
+  content:"Aphrodite · Cabin X";
+}
+
+.nlt-pnj .nlt-pie::before{
+  content:"Monster Record";
+}
+
+/* MOVILES */
+
+@media(max-width:480px){
+  .nlt{gap:5px}
+  .nlt-interior{padding:6px}
+  .nlt-nombre{font-size:20px}
+  .nlt-mini{letter-spacing:.8px}
+  .nlt-resultado{padding:5px}
+  .nlt-resultado small{font-size:9px}
+  .nlt-stats b{font-size:20px}
+  .nlt-info{font-size:9px}
+  .nlt-adorno{height:42px}
+}
