@@ -1,0 +1,435 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&family=UnifrakturMaguntia&display=swap');
+
+/* CONTENEDOR PRINCIPAL */
+
+.oc-relics,
+.oc-relics * {
+  box-sizing: border-box;
+}
+
+.oc-relics {
+  --oc-gold: #c3a477;
+  --oc-gold-dark: #82694a;
+  --oc-ink: #e8e1d2;
+  --oc-wine: #492924;
+  --oc-art: url("oc-relics-arte.png");
+
+  position: relative;
+  isolation: isolate;
+  max-width: 800px;
+  width: 100%;
+  min-width: 0;
+  margin: 24px auto;
+  padding: clamp(18px, 4%, 42px);
+  border: 1px solid var(--oc-gold-dark);
+  outline: 1px solid #4f4130;
+  outline-offset: -7px;
+
+  background:
+    radial-gradient(ellipse at 10% 0%, #363028 0%, transparent 37%),
+    radial-gradient(ellipse at 90% 100%, #342b23 0%, transparent 40%),
+    repeating-linear-gradient(117deg, #fff1 0px, transparent 1px, transparent 7px),
+    #181a17;
+
+  color: var(--oc-ink);
+  font: 400 16px/1.72 'Lora', Georgia, serif;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+/* ORNAMENTOS */
+
+.oc-relics::before,
+.oc-relics::after {
+  content: "❦";
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+  color: var(--oc-gold);
+  font: 35px/1 Georgia, serif;
+}
+
+.oc-relics::before {
+  left: 12px;
+  top: 10px;
+  transform: rotate(-45deg);
+}
+
+.oc-relics::after {
+  right: 12px;
+  bottom: 10px;
+  transform: rotate(135deg);
+}
+
+/* CABECERA */
+
+.oc-relics .oc-header {
+  position: relative;
+  isolation: isolate;
+  text-align: center;
+  padding: 0 0 18px;
+  overflow: hidden;
+}
+
+.oc-relics .oc-header::before,
+.oc-relics .oc-header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  top: 24px;
+  width: 148px;
+  height: 170px;
+  background-image: var(--oc-art);
+  background-repeat: no-repeat;
+  background-size: 660px auto;
+  opacity: .85;
+}
+
+.oc-relics .oc-header::before {
+  left: 0;
+  background-position: left -22px;
+  mask-image: linear-gradient(to right, #000 45%, transparent 100%);
+}
+
+.oc-relics .oc-header::after {
+  right: 0;
+  background-position: right -22px;
+  mask-image: linear-gradient(to left, #000 45%, transparent 100%);
+}
+
+.oc-relics .oc-brand,
+.oc-relics .oc-meta,
+.oc-relics .oc-sign small {
+  color: var(--oc-gold);
+  text-transform: uppercase;
+  font: 600 11px/1.65 'Cinzel', Georgia, serif;
+  letter-spacing: .19em;
+}
+
+.oc-relics .oc-brand {
+  position: relative;
+  margin: 0 auto 18px;
+}
+
+/* EMBLEMA SUPERIOR */
+
+.oc-relics .oc-emblem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--oc-gold);
+  margin: 0 auto 8px;
+  max-width: 270px;
+}
+
+.oc-relics .oc-emblem::before,
+.oc-relics .oc-emblem::after {
+  content: "";
+  height: 12px;
+  flex: 1;
+  border-top: 1px solid var(--oc-gold-dark);
+  border-bottom: 1px solid var(--oc-gold-dark);
+  background: linear-gradient(0deg, #39221e, #673a31, #30201b);
+  border-radius: 50% 15% 50% 15%;
+}
+
+.oc-relics .oc-emblem::after {
+  transform: scaleX(-1);
+}
+
+.oc-relics .oc-emblem span {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--oc-gold);
+  outline: 1px solid var(--oc-gold-dark);
+  outline-offset: 3px;
+  border-radius: 50%;
+  font: 29px/1 Georgia, serif;
+}
+
+/* TITULOS */
+
+.oc-relics .oc-title {
+  margin: 10px auto 0;
+  color: #dfc397;
+  font: 400 clamp(24px, 5vw, 49px)/1.12 'Cinzel', Georgia, serif;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+  max-width: 100%;
+  text-shadow: 0 2px 6px #000;
+}
+
+.oc-relics .oc-subtitle {
+  color: #d4b88b;
+  font: 400 clamp(35px, 7vw, 66px)/1 'Pinyon Script', cursive;
+  text-shadow: 0 2px 4px #000;
+  margin: -1px auto 12px;
+}
+
+.oc-relics .oc-meta {
+  border-block: 1px solid var(--oc-gold-dark);
+  padding: 8px 5px;
+  margin: 0;
+  background: #171713d9;
+}
+
+/* CUERPO DEL COMUNICADO */
+
+.oc-relics .oc-intro {
+  margin: 13px 0 0;
+  display: flow-root;
+}
+
+.oc-relics p {
+  margin: 0 0 1em;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+}
+
+.oc-relics p:last-child {
+  margin-bottom: 0;
+}
+
+/* LETRA CAPITULAR AUTOMATICA */
+
+.oc-relics .oc-drop {
+  padding-top: 2px;
+}
+
+.oc-relics .oc-drop::first-letter {
+  float: left;
+  color: #e3c393;
+  text-transform: uppercase;
+  font: 400 79px/.91 'UnifrakturMaguntia', Georgia, serif;
+  padding: 12px 14px 13px;
+  margin: 4px 17px 5px 0;
+  background: radial-gradient(ellipse at 24% 15%, #75493a, #351d1a 72%);
+  border: 1px solid var(--oc-gold);
+  outline: 1px solid var(--oc-gold-dark);
+  outline-offset: 3px;
+  text-shadow: 1px 2px 1px #332018, -1px -1px 0 #e5cca2;
+}
+
+/* SEPARADOR */
+
+.oc-relics .oc-rule {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin: 22px 0 28px;
+  color: var(--oc-gold);
+  font: 25px/1 Georgia, serif;
+}
+
+.oc-relics .oc-rule::before,
+.oc-relics .oc-rule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--oc-gold));
+}
+
+.oc-relics .oc-rule::after {
+  transform: scaleX(-1);
+}
+
+/* COLUMNAS */
+
+.oc-relics .oc-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  align-items: stretch;
+  margin: 30px 0;
+}
+
+/* APARTADOS CON MARCO */
+
+.oc-relics .oc-panel {
+  min-width: 0;
+  border: 1px solid var(--oc-gold-dark);
+  box-shadow: inset 0 0 0 3px #271f19;
+  padding: 20px 19px 16px;
+  position: relative;
+  margin: 17px 0 24px;
+  background: #11120f33;
+}
+
+.oc-relics .oc-columns .oc-panel {
+  margin: 0;
+}
+
+.oc-relics .oc-heading {
+  width: fit-content;
+  max-width: 100%;
+  text-align: center;
+  margin: -34px auto 11px;
+  padding: 6px 15px;
+  background: linear-gradient(155deg, #62372e, #351e1b);
+  color: #e4c89c;
+  border: 1px solid var(--oc-gold-dark);
+  outline: 1px solid #3c2c23;
+  outline-offset: 2px;
+  font: 600 14px/1.45 'Cinzel', Georgia, serif;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+
+/* FIRMA ADMINISTRATIVA */
+
+.oc-relics .oc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 154px;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--oc-gold-dark);
+  background: radial-gradient(ellipse at 82% 100%, #86674744, transparent 66%);
+}
+
+.oc-relics .oc-sign {
+  min-width: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.oc-relics .oc-signature {
+  color: #d7ba8c;
+  font: 400 clamp(25px, 4.6vw, 47px)/1.25 'Pinyon Script', cursive;
+}
+
+.oc-relics .oc-sign small {
+  display: block;
+  margin-top: 5px;
+}
+
+/* SELLO DE LACRE */
+
+.oc-relics .oc-seal {
+  position: relative;
+  width: 126px;
+  height: 144px;
+  flex: 0 0 126px;
+  background: radial-gradient(ellipse at 35% 25%, #8c4b40, #4a201f 65%, #281313);
+  border-radius: 47% 52% 49% 46%;
+  box-shadow: 0 4px 10px #0008, inset 0 0 0 3px #753d36;
+  display: grid;
+  place-items: center;
+  color: #d2a77b;
+  font: 36px/1 'Cinzel', Georgia, serif;
+}
+
+.oc-relics .oc-seal::before {
+  content: "OC";
+  display: grid;
+  place-items: center;
+  width: 91px;
+  height: 91px;
+  border: 3px double #aa7155;
+  border-radius: 50%;
+  text-shadow: 1px 2px #351915;
+}
+
+.oc-relics .oc-seal::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  background-image: var(--oc-art);
+  background-size: 600px auto;
+  background-position: -394px -493px;
+  background-repeat: no-repeat;
+  mask-image: radial-gradient(ellipse at 52% 48%, #000 0%, #000 58%, transparent 79%);
+}
+
+.oc-relics .oc-seal:has(i) {
+  background: transparent;
+  box-shadow: none;
+}
+
+.oc-relics .oc-seal:has(i)::before {
+  opacity: 0;
+}
+
+/* IMAGEN OPCIONAL */
+
+.oc-relics .oc-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--oc-gold-dark);
+  margin: 20px 0;
+}
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 580px) {
+  .oc-relics {
+    padding: 21px 17px;
+    font-size: 15px;
+    margin: 12px auto;
+  }
+
+  .oc-relics .oc-header::before,
+  .oc-relics .oc-header::after {
+    opacity: .30;
+    width: 78px;
+    height: 135px;
+  }
+
+  .oc-relics .oc-brand,
+  .oc-relics .oc-meta,
+  .oc-relics .oc-sign small {
+    font-size: 10px;
+    letter-spacing: .12em;
+  }
+
+  .oc-relics .oc-drop::first-letter {
+    font-size: 58px;
+    padding: 8px 10px;
+    margin-right: 12px;
+  }
+
+  .oc-relics .oc-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 31px;
+  }
+
+  .oc-relics .oc-panel {
+    padding: 20px 13px 14px;
+  }
+
+  .oc-relics .oc-footer {
+    gap: 5px;
+    min-height: 130px;
+  }
+
+  .oc-relics .oc-seal {
+    transform: scale(.82);
+    transform-origin: right center;
+    flex-basis: 126px;
+    margin-left: -20px;
+  }
+
+  .oc-relics .oc-signature {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 340px) {
+  .oc-relics .oc-footer {
+    flex-direction: column;
+  }
+
+  .oc-relics .oc-seal {
+    flex-basis: auto;
+    margin: 0;
+    transform-origin: center;
+  }
+}
