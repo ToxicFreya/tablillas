@@ -433,3 +433,32 @@
     transform-origin: center;
   }
 }
+
+/* SELLO DE LACRE OFICIAL */
+
+.oc-relics .oc-seal,
+.oc-relics .oc-seal:has(i) {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  width: 145px;
+  height: 160px;
+  flex-basis: 145px;
+}
+
+.oc-relics .oc-seal::before {
+  display: none;
+}
+
+.oc-relics .oc-seal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("oc-relics-sello.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  mask-image: none;
+  -webkit-mask-image: none;
+  filter: drop-shadow(0 5px 7px #0008);
+}
