@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&family=Pinyon+Script&family=UnifrakturMaguntia&display=swap');
+
+/* The Forgotten Chronicles */
+.oc-chronicles, .oc-chronicles * { box-sizing: border-box; }
+.oc-chronicles {
+  --occ-gold: #c9ab7d;
+  --occ-line: #806447;
+  --occ-paper: #e8dfcf;
+  --occ-wine: #492627;
+  width: 100%;
+  max-width: 760px;
+  margin: 20px auto;
+  padding: clamp(18px, 4%, 36px);
+  background: radial-gradient(ellipse at top, #332427, transparent 50%), #1b1818;
+  border: 1px solid var(--occ-line);
+  outline: 1px solid #503b32;
+  outline-offset: -6px;
+  color: var(--occ-paper);
+  font: 400 16px/1.8 'Lora', Georgia, serif;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.oc-chronicles .occ-header {
+  text-align: center;
+  padding: 12px 0 18px;
+}
+.oc-chronicles .occ-brand,
+.oc-chronicles .occ-meta {
+  color: var(--occ-gold);
+  font: 600 11px/1.6 'Cinzel', Georgia, serif;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+.oc-chronicles .occ-crest {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--occ-gold);
+  margin: 14px auto 5px;
+  max-width: 260px;
+  font: 28px/1 Georgia, serif;
+}
+.oc-chronicles .occ-crest::before,
+.oc-chronicles .occ-crest::after {
+  content: "";
+  flex: 1;
+  border-block: 1px solid var(--occ-line);
+  height: 5px;
+}
+.oc-chronicles .occ-title {
+  color: #e7c89b;
+  font: 400 clamp(26px, 5vw, 44px)/1.2 'Cinzel', Georgia, serif;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  margin: 8px 0 0;
+}
+.oc-chronicles .occ-subtitle {
+  color: #d9bc91;
+  font: 400 clamp(34px, 7vw, 58px)/1.1 'Pinyon Script', cursive;
+  margin: 0 0 16px;
+}
+.oc-chronicles .occ-meta {
+  border-block: 1px solid var(--occ-line);
+  background: var(--occ-wine);
+  padding: 8px 5px;
+}
+.oc-chronicles .occ-photo {
+  display: block;
+  width: 100%;
+  height: clamp(145px, 32vw, 245px);
+  border: 1px solid var(--occ-line);
+  padding: 4px;
+  object-fit: cover;
+  object-position: center;
+  background: #211b1b;
+  filter: saturate(.78);
+}
+.oc-chronicles .occ-caption {
+  color: #cbb99d;
+  text-align: center;
+  font-size: 12px;
+  font-style: italic;
+  margin: 6px 0 20px;
+}
+.oc-chronicles .occ-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--occ-gold);
+  margin: 20px 0;
+  font: 21px/1 Georgia, serif;
+}
+.oc-chronicles .occ-divider::before,
+.oc-chronicles .occ-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--occ-line);
+}
+.oc-chronicles .occ-intro {
+  display: flow-root;
+  margin: 0 0 26px;
+}
+.oc-chronicles p {
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  margin: 0 0 1em;
+}
+.oc-chronicles p:last-child { margin-bottom: 0; }
+.oc-chronicles .occ-drop::first-letter {
+  float: left;
+  color: #e5c698;
+  background: radial-gradient(ellipse at top left, #774438, #432323);
+  border: 1px solid var(--occ-gold);
+  font: 400 74px/.95 'UnifrakturMaguntia', Georgia, serif;
+  padding: 10px 13px;
+  margin: 7px 15px 5px 0;
+  text-transform: uppercase;
+}
+.oc-chronicles .occ-section {
+  margin: 26px 0;
+  padding: 0 0 4px 18px;
+  border-left: 2px solid var(--occ-line);
+}
+.oc-chronicles .occ-heading {
+  color: #e0bd91;
+  font: 600 16px/1.5 'Cinzel', Georgia, serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 5px 0 9px;
+  margin: 0 0 12px;
+  border-bottom: 1px solid #654837;
+}
+.oc-chronicles .occ-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--occ-line);
+  padding: 15px 0 0;
+  margin-top: 28px;
+}
+.oc-chronicles .occ-sign {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+.oc-chronicles .occ-signature {
+  color: #d9bc91;
+  font: 400 clamp(28px, 5vw, 44px)/1.25 'Pinyon Script', cursive;
+}
+.oc-chronicles .occ-sign small {
+  display: block;
+  color: var(--occ-gold);
+  font: 600 10px/1.6 'Cinzel', Georgia, serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.oc-chronicles .occ-seal {
+  width: 138px;
+  height: 150px;
+  flex: 0 0 138px;
+  background: url("oc-relics-sello.png") center/contain no-repeat;
+  filter: drop-shadow(0 4px 5px #0008);
+}
+@media (max-width: 580px) {
+  .oc-chronicles { padding: 20px 16px; font-size: 15px; }
+  .oc-chronicles .occ-brand, .oc-chronicles .occ-meta { font-size: 10px; letter-spacing: .1em; }
+  .oc-chronicles .occ-drop::first-letter { font-size: 58px; padding: 8px 10px; margin-right: 12px; }
+  .oc-chronicles .occ-section { padding-left: 12px; }
+  .oc-chronicles .occ-seal { width: 92px; height: 108px; flex-basis: 92px; }
+  .oc-chronicles .occ-signature { font-size: 27px; }
+}
